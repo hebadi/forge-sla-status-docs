@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — ForgeSLA &amp; Status</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="index.html">ForgeSLA &amp; Status</a>
+      <div class="links">
+        <a href="index.html">Overview &amp; Pricing</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="support.html">Support</a>
+      </div>
+    </nav>
+    <h1>Privacy Policy</h1>
+    <p><em>Effective Date: December 25, 2026</em></p>
+    <h2>1. 100% Zero External Egress (Runs on Atlassian)</h2>
+    <p>ForgeSLA &amp; Status (developed by ForgeWorklog Labs) runs exclusively on Atlassian Forge (<code>nodejs22.x</code>, native UI Kit). It makes <strong>zero</strong> outbound network calls to external servers, databases, analytics platforms, or sub-processors. All Jira issue changelogs and SLA snapshots remain strictly inside Atlassian Cloud.</p>
+    <h2>2. Data Accessed &amp; Stored</h2>
+    <ul>
+      <li><strong>Read-Only Jira Access (<code>read:jira-work</code>):</strong> Reads issue keys, summaries, statuses, priorities, and status-change timestamps strictly in the signed-in user's context (<code>api.asUser()</code>).</li>
+      <li><strong>Tenant-Isolated Forge KVS (<code>storage:app</code>):</strong> Stores configurable SLA thresholds and immutable SHA-256 compliance snapshot metadata (including the <code>accountId</code> of the user who locked a snapshot) inside Atlassian-encrypted Forge storage.</li>
+    </ul>
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <p>Uninstalling the app removes tenant storage in accordance with Atlassian Forge lifecycle policies. For privacy or GDPR inquiries, email <a href="mailto:drebadihamid@gmail.com">drebadihamid@gmail.com</a>.</p>
+  </div>
+</body>
+</html>
