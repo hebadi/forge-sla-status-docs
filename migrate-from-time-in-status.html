@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Connect-to-Forge Time in Status &amp; SLA Migration Guide for Jira Cloud | ForgeSLA &amp; Status</title>
+  <meta
+    name="description"
+    content="Migrating from legacy Atlassian Connect Time in Status or SLA add-ons? ForgeSLA &amp; Status is 100% Runs on Atlassian with business-hours duration math, P50/P90 bottlenecks, SHA-256 SLA audit locks, and $0.90/user/mo pricing."
+  />
+  <link rel="canonical" href="https://hebadi.github.io/forge-sla-status-docs/migrate-from-time-in-status.html" />
+  <meta property="og:title" content="Jira Time in Status &amp; SLA Connect-to-Forge Migration | ForgeSLA &amp; Status" />
+  <meta property="og:description" content="Zero-egress Jira Cloud Time-in-Status &amp; SLA compliance ledger verified Runs on Atlassian. Free for 1–10 users; $0.90/user/mo for 11–100." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://hebadi.github.io/forge-sla-status-docs/migrate-from-time-in-status.html" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does ForgeSLA & Status compute historical Time-in-Status from existing Jira issues?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ForgeSLA & Status reads native Jira issue changelogs via read:jira-work so you get full historical business-hours Time-in-Status and P50/P90 bottleneck analytics immediately upon install without waiting weeks for data collection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does ForgeSLA & Status send Jira issue data to external servers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. ForgeSLA & Status is officially verified Runs on Atlassian with zero external egress permissions, zero external servers, and read-only Jira scopes."
+          }
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a class="brand" href="index.html">ForgeSLA &amp; Status</a>
+      <div class="links">
+        <a href="index.html">Overview &amp; Pricing</a>
+        <a href="migrate-from-time-in-status.html">Connect-to-Forge Guide</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="support.html">Support</a>
+      </div>
+    </nav>
+
+    <span class="badge">Runs on Atlassian &middot; Connect-to-Forge Migration &middot; 30-Day Free Trial</span>
+    <h1>Replace Legacy Connect Time-in-Status &amp; SLA Add-ons with Zero-Egress Atlassian Forge.</h1>
+    <p>
+      Switching off legacy Atlassian Connect reporting apps shouldn't mean losing historical status metrics or paying
+      $115–$182+/month at 100 seats. <strong>ForgeSLA &amp; Status</strong> calculates exact working-hours Time-in-Status,
+      P50/P90 workflow bottlenecks, and immutable SHA-256 SLA compliance snapshots directly from your native Jira issue
+      changelogs — 100% inside Atlassian Cloud.
+    </p>
+
+    <h2>Side-by-Side Comparison</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Criteria</th>
+          <th>ForgeSLA &amp; Status</th>
+          <th>Legacy Connect Time-in-Status / SLA Apps</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Hosting &amp; Data Residency</strong></td>
+          <td>100% Atlassian Forge (<code>Runs on Atlassian</code> eligible) · zero external servers</td>
+          <td>External vendor cloud infrastructure &amp; data egress</td>
+        </tr>
+        <tr>
+          <td><strong>Historical Backfill</strong></td>
+          <td>Instant — computes directly from native Jira issue changelogs</td>
+          <td>Often requires external re-indexing jobs or delayed syncs</td>
+        </tr>
+        <tr>
+          <td><strong>Business-Hours &amp; Holidays</strong></td>
+          <td>Minute-level 9–5 M–F working-hours math + custom holiday calendars + 24x7 mode</td>
+          <td>Frequently gated behind higher-priced plans</td>
+        </tr>
+        <tr>
+          <td><strong>Audit Compliance</strong></td>
+          <td>Immutable SHA-256 compliance ledger snapshots + formula-safe CSV exports</td>
+          <td>Unlocked CSV exports without tamper-evident hashes</td>
+        </tr>
+        <tr>
+          <td><strong>11–100 Seat Pricing</strong></td>
+          <td><code>$0.90/user/mo</code> ($90/mo at 100 seats · $0/mo for 1–10 users)</td>
+          <td><code>$1.15–$1.82/user/mo</code> ($115–$182/mo at 100 seats)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>5-Minute Switch Checklist</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Install &amp; Pick Business Hours</h3>
+        <p>Install <strong>ForgeSLA &amp; Status</strong> in Jira Cloud (free for 1–10 users; 30-day free trial for 11+ users) and confirm your M–F schedule &amp; holiday dates.</p>
+      </div>
+      <div class="card">
+        <h3>2. Inspect Historical P50 / P90</h3>
+        <p>Select your Jira project or JQL filter to immediately view historical Time-in-Status, P50 Median, P90 Bottlenecks, and reopen bounce rates.</p>
+      </div>
+      <div class="card">
+        <h3>3. Lock Monthly SLA Ledger</h3>
+        <p>Define SLA thresholds per status, lock your SHA-256 audit snapshot for executive/SOC 2 review, and retire legacy Connect subscriptions cleanly.</p>
+      </div>
+    </div>
+
+    <p style="margin-top: 24px; font-size: 0.9rem; color: var(--muted)">
+      <strong>Trademark Notice:</strong> Atlassian, Jira, and Forge are trademarks of Atlassian Pty Ltd. Third-party app names referenced in migration guides belong to their respective owners. ForgeWorklog Labs is an independent Atlassian Marketplace vendor.
+    </p>
+
+    <footer>
+      &copy; 2026 ForgeWorklog Labs &middot;
+      <a href="index.html">Home</a> &middot;
+      <a href="privacy.html">Privacy Policy</a> &middot;
+      <a href="terms.html">Terms of Service</a> &middot;
+      <a href="support.html">Support</a>
+    </footer>
+  </div>
+</body>
+</html>
