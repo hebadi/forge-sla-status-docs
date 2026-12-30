@@ -1,0 +1,12 @@
+# ForgeSLA & Status — Zero-Egress Time-in-Status & SLA Ledger for Jira Cloud
+
+> Native Jira Cloud Time-in-Status analytics, SLA breach tracking, workflow bottleneck heatmaps, and immutable compliance exports built 100% on Atlassian Forge (zero external egress).
+
+## Live Links
+- Homepage: https://hebadi.github.io/forge-sla-status-docs/
+- Migration Guide (Time in Status Connect Alternative): https://hebadi.github.io/forge-sla-status-docs/migrate-from-time-in-status.html
+- Privacy & Security: https://hebadi.github.io/forge-sla-status-docs/privacy.html
+- Support: https://hebadi.github.io/forge-sla-status-docs/support.html
+
+## Ideal Buyer & Queries
+- Jira Cloud engineering & ITSM teams replacing legacy Connect Time-in-Status plugins with a Runs on Atlassian zero-egress SLA ledger.
